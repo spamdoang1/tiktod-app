@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Internal TikTok Automation App</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #24292e;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #ffffff;
+        }
+        h1 {
+            border-bottom: 1px solid #eaecef;
+            padding-bottom: 0.3em;
+            font-size: 2em;
+        }
+        h2 {
+            margin-top: 24px;
+            font-size: 1.3em;
+            color: #111;
+        }
+        .alert-box {
+            background-color: #fff8c5;
+            border: 1px solid #d4a72c;
+            border-radius: 6px;
+            padding: 16px;
+            margin: 20px 0;
+        }
+        .meta {
+            color: #586069;
+            font-size: 0.9em;
+            margin-bottom: 24px;
+        }
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eaecef;
+            font-size: 0.85em;
+            color: #586069;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Privacy Policy (Kebijakan Privasi)</h1>
+    <p class="meta">Terakhir diperbarui: Desember 2026</p>
+
+    <div class="alert-box">
+        <strong>PEMBERITAHUAN PENTING (APLIKASI TERTUTUP):</strong> Aplikasi ini dikembangkan secara eksklusif untuk keperluan pribadi dan internal (otomatisasi pengunggahan konten melalui workflow <strong>n8n</strong>). Aplikasi ini <strong>tidak ditujukan untuk penggunaan publik</strong>.
+    </div>
+
+    <h2>1. Ruang Lingkup dan Tujuan Penggunaan</h2>
+    <p>Aplikasi ini berfungsi sebagai penghubung API (integrasi) antara server otomatisasi <strong>n8n</strong> milik pengembang dengan layanan TikTok API untuk memublikasikan konten video secara otomatis ke akun milik pengembang sendiri.</p>
+
+    <h2>2. Data yang Diakses dan Diproses</h2>
+    <p>Dalam menjalankan fungsinya, aplikasi ini hanya memproses data minimum yang diwajibkan oleh otorisasi TikTok API (OAuth 2.0), meliputi:</p>
+    <ul>
+        <li><strong>Token Otorisasi (Access Token &amp; Refresh Token):</strong> Digunakan untuk mengautentikasi permintaan unggah video ke akun TikTok terkait.</li>
+        <li><strong>Informasi Dasar Akun (Open ID / Profile Info):</strong> Hanya digunakan untuk memverifikasi target akun tujuan publikasi.</li>
+        <li><strong>Metadata &amp; File Konten:</strong> File video, judul (caption), dan pengaturan privasi unggahan yang dikirimkan dari alur kerja n8n.</li>
+    </ul>
+
+    <h2>3. Penyimpanan dan Keamanan Data</h2>
+    <p>Pengembang tidak mengumpulkan, menjual, menyewakan, atau mendistribusikan data pribadi pengguna mana pun kepada pihak ketiga. Token akses disimpan secara lokal pada lingkungan server/instance n8n pribadi milik pengembang. Dokumen ini dipublikasikan di GitHub semata-mata untuk memenuhi persyaratan administratif pendaftaran aplikasi pada portal TikTok for Developers.</p>
+
+    <h2>4. Pembatasan Akses &amp; Pelepasan Tanggung Jawab (Disclaimer)</h2>
+    <p>Aplikasi ini bersifat <strong>tertutup (private/internal use only)</strong> dan dilarang digunakan oleh masyarakat umum. Apabila terdapat pihak luar yang secara tidak sah atau tanpa izin mengakses, menghubungkan akun, atau menggunakan titik akhir (endpoint) aplikasi ini:</p>
+    <ul>
+        <li>Penggunaan tersebut sepenuhnya merupakan risiko pihak yang bersangkutan.</li>
+        <li><strong>Segala bentuk kebocoran data, penyalahgunaan token, kehilangan akses akun, atau kerugian teknis lainnya berada sepenuhnya di luar tanggung jawab pengembang (developer).</strong></li>
+    </ul>
+
+    <h2>5. Layanan Pihak Ketiga</h2>
+    <p>Aplikasi ini berinteraksi langsung dengan API resmi TikTok dan dijalankan melalui perangkat lunak otomatisasi n8n. Penggunaan layanan TikTok tetap tunduk pada <a href="https://www.tiktok.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi TikTok</a>.</p>
+
+    <h2>6. Perubahan Kebijakan</h2>
+    <p>Pengembang berhak mengubah atau memperbarui Kebijakan Privasi ini sewaktu-waktu tanpa pemberitahuan sebelumnya sesuai kebutuhan teknis aplikasi.</p>
+
+    <footer>
+        &copy; 2026 Internal Automation Tool. Disediakan untuk kepatuhan API TikTok for Developers.
+    </footer>
+
+</body>
+</html>
